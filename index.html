@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Psychology with Sara | Compassionate Mental Health Care</title>
+  <meta name="description" content="Psychology with Sara offers compassionate, evidence-based therapy to help you find clarity, healing, and lasting well-being. Book your first session today." />
+  <meta property="og:title" content="Psychology with Sara" />
+  <meta property="og:description" content="Compassionate mental health care tailored to you." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Noise overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- ── NAV ── -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">
+      <span class="nav__logo-icon">✦</span>
+      <span>Psychology with Sara</span>
+    </div>
+    <ul class="nav__links">
+      <li><a href="#about" class="nav__link">About</a></li>
+      <li><a href="#services" class="nav__link">Services</a></li>
+      <li><a href="#approach" class="nav__link">Approach</a></li>
+      <li><a href="#testimonials" class="nav__link">Stories</a></li>
+      <li><a href="#contact" class="nav__link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn--nav" id="nav-cta">Book a Session</a>
+    <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <button class="mobile-menu__close" id="mobile-close">✕</button>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#approach">Approach</a></li>
+      <li><a href="#testimonials">Stories</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn--primary">Book a Session</a>
+  </div>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-orbs">
+      <div class="orb orb--1"></div>
+      <div class="orb orb--2"></div>
+      <div class="orb orb--3"></div>
+    </div>
+    <div class="hero__content">
+      <div class="hero__badge" id="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Now accepting new clients</span>
+      </div>
+      <h1 class="hero__title" id="hero-title">
+        <span class="hero__title-line">Find Your</span>
+        <span class="hero__title-line hero__title-line--italic">Inner Peace</span>
+        <span class="hero__title-line">& Thrive</span>
+      </h1>
+      <p class="hero__subtitle" id="hero-subtitle">
+        A safe, compassionate space where healing begins. Together, we'll
+        uncover your strengths, work through challenges, and help you
+        build the life you deserve.
+      </p>
+      <div class="hero__actions" id="hero-actions">
+        <a href="#contact" class="btn btn--primary">Begin Your Journey</a>
+        <a href="#about" class="btn btn--ghost">Meet Sara →</a>
+      </div>
+      <div class="hero__stats" id="hero-stats">
+        <div class="stat">
+          <span class="stat__num" data-count="500">0</span><span class="stat__num">+</span>
+          <span class="stat__label">Lives Touched</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num" data-count="12">0</span><span class="stat__num">+</span>
+          <span class="stat__label">Years Experience</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num" data-count="98">0</span><span class="stat__num">%</span>
+          <span class="stat__label">Client Satisfaction</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__image-wrap" id="hero-image">
+      <div class="hero__image-glow"></div>
+      <img src="assets/hero.jpg" alt="Peaceful therapy session illustration" class="hero__image" />
+      <div class="hero__floating-card hero__floating-card--top" id="float-card-1">
+        <span class="float-icon">🌿</span>
+        <div>
+          <strong>Evidence-Based</strong>
+          <small>CBT · EMDR · DBT</small>
+        </div>
+      </div>
+      <div class="hero__floating-card hero__floating-card--bottom" id="float-card-2">
+        <span class="float-icon">✦</span>
+        <div>
+          <strong>Telehealth Available</strong>
+          <small>From the comfort of home</small>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-cue" id="scroll-cue">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── MARQUEE STRIP ── -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Anxiety Relief</span><span class="sep">✦</span>
+      <span>Depression</span><span class="sep">✦</span>
+      <span>Trauma Healing</span><span class="sep">✦</span>
+      <span>Relationship Counseling</span><span class="sep">✦</span>
+      <span>Self-Esteem</span><span class="sep">✦</span>
+      <span>Life Transitions</span><span class="sep">✦</span>
+      <span>Grief & Loss</span><span class="sep">✦</span>
+      <span>Burnout Recovery</span><span class="sep">✦</span>
+      <!-- Duplicate for seamless loop -->
+      <span>Anxiety Relief</span><span class="sep">✦</span>
+      <span>Depression</span><span class="sep">✦</span>
+      <span>Trauma Healing</span><span class="sep">✦</span>
+      <span>Relationship Counseling</span><span class="sep">✦</span>
+      <span>Self-Esteem</span><span class="sep">✦</span>
+      <span>Life Transitions</span><span class="sep">✦</span>
+      <span>Grief & Loss</span><span class="sep">✦</span>
+      <span>Burnout Recovery</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ── ABOUT ── -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__image-col">
+          <div class="about__image-wrap reveal-left">
+            <img src="assets/sara.jpg" alt="Dr. Sara — Licensed Psychologist" class="about__image" />
+            <div class="about__image-tag">
+              <span>Licensed Psychologist</span>
+              <span>Psy.D · Licensed 2013</span>
+            </div>
+            <div class="about__accent-circle"></div>
+          </div>
+        </div>
+        <div class="about__content reveal-right">
+          <span class="section-eyebrow">About Sara</span>
+          <h2 class="section-title">Healing is a<br /><em>journey, not a destination</em></h2>
+          <p class="about__bio">
+            Hi, I'm Sara — a licensed psychologist with over 12 years of experience helping
+            individuals and couples navigate anxiety, depression, trauma, and life's complex
+            transitions. My approach is warm, non-judgmental, and deeply collaborative.
+          </p>
+          <p class="about__bio">
+            I believe that every person carries within them the capacity for profound growth.
+            My role is simply to walk alongside you, offering evidence-based tools and a safe
+            space to explore what's possible.
+          </p>
+          <div class="about__credentials">
+            <div class="credential">
+              <span class="credential__icon">🎓</span>
+              <div>
+                <strong>Psy.D in Clinical Psychology</strong>
+                <small>Columbia University, 2012</small>
+              </div>
+            </div>
+            <div class="credential">
+              <span class="credential__icon">🏛️</span>
+              <div>
+                <strong>Certified EMDR Therapist</strong>
+                <small>EMDRIA Certified, 2015</small>
+              </div>
+            </div>
+            <div class="credential">
+              <span class="credential__icon">🌱</span>
+              <div>
+                <strong>Mindfulness-Based Therapy</strong>
+                <small>MBSR Trained, UMass Medical</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ── -->
+  <section class="services section" id="services">
+    <div class="services__bg-blob"></div>
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">What I Offer</span>
+        <h2 class="section-title">Specialized <em>Care</em><br />for Every Chapter</h2>
+        <p class="section-desc">Tailored therapeutic support for the moments that matter most in your life.</p>
+      </div>
+      <div class="services__grid">
+        <div class="service-card" data-service="1">
+          <div class="service-card__icon">🌊</div>
+          <h3>Anxiety & Stress</h3>
+          <p>Break free from the cycle of worry. Learn practical tools to calm your nervous system and reclaim your sense of peace.</p>
+          <span class="service-card__tag">CBT · Mindfulness</span>
+        </div>
+        <div class="service-card service-card--featured" data-service="2">
+          <div class="service-card__glow"></div>
+          <div class="service-card__icon">💫</div>
+          <h3>Trauma & PTSD</h3>
+          <p>Process past wounds in a safe, paced environment using EMDR and somatic approaches that honor your body's wisdom.</p>
+          <span class="service-card__tag">EMDR · Somatic</span>
+        </div>
+        <div class="service-card" data-service="3">
+          <div class="service-card__icon">🌿</div>
+          <h3>Depression</h3>
+          <p>Rediscover motivation, meaning, and joy. We'll work together to lift the fog and build sustainable pathways to wellbeing.</p>
+          <span class="service-card__tag">DBT · ACT</span>
+        </div>
+        <div class="service-card" data-service="4">
+          <div class="service-card__icon">💛</div>
+          <h3>Relationship Issues</h3>
+          <p>Strengthen communication, heal relational wounds, and build deeper connections — whether in partnership or with yourself.</p>
+          <span class="service-card__tag">EFT · Gottman</span>
+        </div>
+        <div class="service-card" data-service="5">
+          <div class="service-card__icon">🦋</div>
+          <h3>Life Transitions</h3>
+          <p>Career shifts, grief, identity changes — navigate life's pivotal moments with clarity, resilience, and renewed purpose.</p>
+          <span class="service-card__tag">Narrative · ACT</span>
+        </div>
+        <div class="service-card" data-service="6">
+          <div class="service-card__icon">🧠</div>
+          <h3>Self-Esteem & Identity</h3>
+          <p>Build an unshakeable relationship with yourself. Untangle the stories holding you back and step into who you truly are.</p>
+          <span class="service-card__tag">IFS · Schema</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── APPROACH ── -->
+  <section class="approach section" id="approach">
+    <div class="container">
+      <div class="approach__grid">
+        <div class="approach__content reveal-left">
+          <span class="section-eyebrow">My Philosophy</span>
+          <h2 class="section-title">A whole-person<br /><em>approach to healing</em></h2>
+          <p class="approach__desc">
+            I don't believe in one-size-fits-all therapy. Instead, I draw from multiple
+            evidence-based modalities to create a bespoke path that honors your unique
+            history, needs, and goals.
+          </p>
+          <div class="approach__steps">
+            <div class="approach__step">
+              <div class="step-num">01</div>
+              <div>
+                <strong>Listen & Understand</strong>
+                <p>We begin by creating space for your story — without judgment, without rush.</p>
+              </div>
+            </div>
+            <div class="approach__step">
+              <div class="step-num">02</div>
+              <div>
+                <strong>Explore & Uncover</strong>
+                <p>Together we gently illuminate patterns, beliefs, and root causes beneath the surface.</p>
+              </div>
+            </div>
+            <div class="approach__step">
+              <div class="step-num">03</div>
+              <div>
+                <strong>Heal & Grow</strong>
+                <p>Using targeted techniques, we rewire old patterns and cultivate lasting transformation.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="approach__visual reveal-right">
+          <div class="approach__circle-bg"></div>
+          <div class="approach__modalities">
+            <div class="modality" style="--delay: 0s">CBT</div>
+            <div class="modality" style="--delay: 0.1s">EMDR</div>
+            <div class="modality" style="--delay: 0.2s">DBT</div>
+            <div class="modality" style="--delay: 0.3s">ACT</div>
+            <div class="modality" style="--delay: 0.4s">IFS</div>
+            <div class="modality" style="--delay: 0.5s">EFT</div>
+            <div class="modality modality--center">
+              <span class="modality-inner-text">Your<br>Journey</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS ── -->
+  <section class="testimonials section" id="testimonials">
+    <div class="testimonials__bg"></div>
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">Client Stories</span>
+        <h2 class="section-title">Words from those<br /><em>who've walked this path</em></h2>
+      </div>
+      <div class="testimonials__track" id="testimonials-track">
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <blockquote>"Working with Sara completely changed my relationship with anxiety. I finally feel like I'm living my life instead of just surviving it."</blockquote>
+          <cite>— Maya K., Anxiety & Stress</cite>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <blockquote>"After years of carrying unresolved trauma, Sara helped me find peace I didn't know was possible. Her compassion and expertise are unmatched."</blockquote>
+          <cite>— James R., Trauma & PTSD</cite>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <blockquote>"Sara creates the safest space I've ever experienced. My self-esteem has transformed, and I finally feel like I know who I am."</blockquote>
+          <cite>— Priya T., Identity & Self-Esteem</cite>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <blockquote>"I was skeptical about therapy, but Sara made it feel natural. The tools she gave me work — I use them every single day."</blockquote>
+          <cite>— Daniel M., Depression</cite>
+        </div>
+      </div>
+      <div class="testimonials__dots" id="testimonial-dots">
+        <button class="dot dot--active" data-index="0" aria-label="Testimonial 1"></button>
+        <button class="dot" data-index="1" aria-label="Testimonial 2"></button>
+        <button class="dot" data-index="2" aria-label="Testimonial 3"></button>
+        <button class="dot" data-index="3" aria-label="Testimonial 4"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FAQ ── -->
+  <section class="faq section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">Common Questions</span>
+        <h2 class="section-title">Answers to help you<br /><em>take the first step</em></h2>
+      </div>
+      <div class="faq__list">
+        <div class="faq-item reveal-up">
+          <button class="faq-item__q" aria-expanded="false">
+            <span>What can I expect from our first session?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-item__a">
+            <p>Our first session is a warm, conversational intake. We'll explore what brings you in, your history, and your goals. There's no pressure — it's simply a chance for us to see if we're a good fit and for you to feel comfortable.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal-up">
+          <button class="faq-item__q" aria-expanded="false">
+            <span>How long does therapy typically last?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-item__a">
+            <p>This varies widely. Some clients find meaningful relief in 8–12 sessions; others prefer longer-term work. We'll regularly check in on your progress and adjust our approach together.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal-up">
+          <button class="faq-item__q" aria-expanded="false">
+            <span>Do you offer telehealth sessions?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-item__a">
+            <p>Yes! I offer secure video sessions for clients throughout the state. Telehealth is just as effective as in-person therapy and offers the comfort of meeting from your own space.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal-up">
+          <button class="faq-item__q" aria-expanded="false">
+            <span>Do you accept insurance?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-item__a">
+            <p>I'm currently an out-of-network provider. I can provide a superbill for reimbursement through your insurance. Many clients are reimbursed 40–80% of session fees. Please reach out to discuss fee details.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT CTA ── -->
+  <section class="contact section" id="contact">
+    <div class="contact__bg-glow"></div>
+    <div class="container">
+      <div class="contact__card reveal-up">
+        <div class="contact__content">
+          <span class="section-eyebrow">Ready to Begin?</span>
+          <h2 class="contact__title">Your healing<br /><em>starts with one step</em></h2>
+          <p>Reaching out takes courage. I'll respond within 24 hours to schedule a free 15-minute consultation call — no commitment required.</p>
+          <div class="contact__info">
+            <div class="contact__info-item">
+              <span>📧</span>
+              <a href="mailto:hello@psychologywithsara.com">hello@psychologywithsara.com</a>
+            </div>
+            <div class="contact__info-item">
+              <span>📞</span>
+              <a href="tel:+15551234567">(555) 123-4567</a>
+            </div>
+            <div class="contact__info-item">
+              <span>📍</span>
+              <span>New York, NY · Telehealth Available</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact__form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="concern">What brings you here?</label>
+            <select id="concern" name="concern">
+              <option value="">Select a focus area…</option>
+              <option>Anxiety & Stress</option>
+              <option>Trauma & PTSD</option>
+              <option>Depression</option>
+              <option>Relationship Issues</option>
+              <option>Life Transitions</option>
+              <option>Self-Esteem & Identity</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message (optional)</label>
+            <textarea id="message" name="message" rows="3" placeholder="Anything you'd like me to know before we connect…"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" id="form-submit">
+            <span>Send Message</span>
+            <span class="btn-arrow">→</span>
+          </button>
+          <p class="form-note">🔒 All information is 100% confidential.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="nav__logo">
+            <span class="nav__logo-icon">✦</span>
+            <span>Psychology with Sara</span>
+          </div>
+          <p>A compassionate space for healing, growth, and lasting well-being.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram" class="social-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn" class="social-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="4"/><line x1="8" y1="11" x2="8" y2="16"/><line x1="8" y1="8" x2="8" y2="8.5"/><path d="M12 11v5M12 13a2 2 0 0 1 4 0v3"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Sara</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#approach">Approach</a></li>
+            <li><a href="#testimonials">Stories</a></li>
+            <li><a href="#contact">Book a Session</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Anxiety & Stress</a></li>
+            <li><a href="#services">Trauma & PTSD</a></li>
+            <li><a href="#services">Depression</a></li>
+            <li><a href="#services">Relationships</a></li>
+            <li><a href="#services">Life Transitions</a></li>
+          </ul>
+        </div>
+        <div class="footer__cta">
+          <h4>Ready to Start?</h4>
+          <p>Free 15-min consultation — no commitment.</p>
+          <a href="#contact" class="btn btn--primary">Book Now</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 Psychology with Sara. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">HIPAA Notice</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
